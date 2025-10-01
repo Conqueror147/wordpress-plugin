@@ -1,0 +1,32 @@
+/* Wifi Code Access - styles (final) */
+#wca-wrapper {
+    text-align:center;
+    max-width:420px;
+    margin:20px auto;
+    padding:18px;
+    border-radius:12px;
+    background:linear-gradient(135deg,#fff,#f5f7fb);
+    box-shadow:0 6px 18px rgba(10,10,10,0.06);
+    font-family:system-ui, 'Segoe UI', Roboto, Arial, sans-serif;
+    border:1px solid rgba(0,0,0,0.06);
+}
+#wca-wrapper h2 { margin-bottom:12px; font-size:1.2rem; color:#111; }
+.wca-form input[type="text"]{ padding:10px; width:60%; border-radius:8px; border:1px solid #d1d5db; color:#111; background:#fff; }
+.wca-form button{ padding:10px 14px; border-radius:8px; background:linear-gradient(45deg,#0a84ff,#00a3ff); color:#fff; border:none; margin-left:8px; cursor:pointer; }
+#wca-result{ margin-top:12px; min-height:56px; color:#111; }
+.wca-success{ background:#f0fff4; border:1px solid #d7f3df; padding:10px; border-radius:8px; color:#111; display:flex; flex-direction:column; align-items:center; gap:8px; }
+.wca-success p{ color:#111; margin:6px 0; }
+.wca-ok{ font-weight:700; color:#0b8a3e; }
+.wca-pass-wrap{ display:flex; gap:8px; justify-content:center; align-items:center; margin-top:8px; flex-wrap:wrap; }
+.wca-pass{ border:none; background:transparent; font-weight:700; font-size:1rem; text-align:center; width:140px; color:#111; }
+.wca-toggle, .wca-copy{ padding:8px 10px; border-radius:8px; background:#eef6ff; border:1px solid #dbeeff; cursor:pointer; color:#111; }
+.wca-qrbtn{ padding:8px 10px; border-radius:8px; background:#fff; border:1px solid #dbeeff; cursor:pointer; color:#111; margin-top:5px; }
+.wca-error{ color:#b91c1c; font-weight:600; }
+.wca-qr-modal{ display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:9999; align-items:center; justify-content:center; }
+.wca-qr-modal .wca-qr-inner{ background:#fff; padding:18px; border-radius:10px; text-align:center; position:relative; width:280px; margin:auto; box-shadow:0 8px 24px rgba(0,0,0,0.2); }
+.wca-close-qr{ position:absolute; right:8px; top:6px; background:transparent; border:none; font-size:22px; cursor:pointer; color:#333; line-height:1; padding:6px; border-radius:6px; }
+.wca-toast{ position:fixed; right:16px; bottom:16px; background:#111; color:#fff; padding:8px 12px; border-radius:8px; opacity:0; transform:translateY(10px); transition:all .25s; z-index:99999; }
+.wca-toast.show{ opacity:1; transform:translateY(0); }
+.wca-shake{ animation: wca-shake .6s; }
+@keyframes wca-shake{ 10%,90%{ transform:translateX(-1px);} 20%,80%{ transform:translateX(2px);} 30%,50%,70%{ transform:translateX(-4px);} 40%,60%{ transform:translateX(4px);} }
+@media (max-width:480px){ .wca-form input[type="text"], .wca-form button{ width:100%; margin:6px 0; } .wca-pass-wrap{ flex-direction:column; } }
